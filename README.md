@@ -19,3 +19,9 @@ O link de download desta página aponta sempre para o instalador da versão est�
 Para receber avisos do GitHub, entre na sua conta e clique em **Watch → Custom → Releases** no topo deste repositório. Salve a seleção. Quando receber um aviso, volte a esta página para baixar e instalar a atualização.
 
 [Ver todas as versões e suas novidades](https://github.com/jhonathanbsa-dot/lume-7even-downloads/releases)
+
+## Enviar sugestões
+
+No Lume, abra a engrenagem e clique em **Enviar sugestão**. Você também pode [abrir o formulário no GitHub](https://github.com/jhonathanbsa-dot/lume-7even-downloads/issues/new?template=sugestao.yml).
+
+Entre na sua conta do GitHub para publicar. As sugestões e as respostas ficam visíveis a todos na [lista de sugestões](https://github.com/jhonathanbsa-dot/lume-7even-downloads/issues).
